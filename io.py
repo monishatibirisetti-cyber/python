@@ -1,0 +1,11 @@
+a=int(input("Enter value="))
+print(a)
+b=float(input("Enter float value="))
+print(b)
+c=str(input("Enter string="))
+print(c)
+d=bool(input("Enter boolean value ="))
+print(d)
+print(input("Enter any value="))
+e=bin(input("Enter binary value="))
+
